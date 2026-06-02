@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 经济学通识课 · The Economics of Transformative AI — A Reader</title>
+<meta name="description" content="改写自 NBER《变革性 AI 经济学工作坊·2025 秋》全 17 场报告的通识电子书，中英双语、HTML/PDF。A beginner-friendly e-book rewriting all 17 NBER Economics of Transformative AI talks.">
+<!-- Social preview (GitHub Pages: https://feigaobox10.github.io/ai-economics-reader/) -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://feigaobox10.github.io/ai-economics-reader/">
+<meta property="og:title" content="AI 经济学通识课 · The Economics of Transformative AI — A Reader">
+<meta property="og:description" content="看懂“变革性 AI”如何改写工作、增长、市场与社会 —— 高中生也能读懂。改写自 NBER 工作坊全 17 场报告。">
+<meta property="og:image" content="https://feigaobox10.github.io/ai-economics-reader/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI 经济学通识课 · The Economics of Transformative AI — A Reader">
+<meta name="twitter:description" content="How transformative AI could reshape work, growth, markets & society — written so a high-schooler can follow.">
+<meta name="twitter:image" content="https://feigaobox10.github.io/ai-economics-reader/assets/og-image.png">
+<style>
+  :root{
+    --bg:#efece3; --paper:#fffdf9; --ink:#221f1a; --ink-soft:#544f46; --ink-faint:#8a8275;
+    --accent:#1d6b66; --accent-d:#13524e; --accent2:#a8521d; --line:#e2dccd;
+    --serif:"Noto Serif CJK SC","Songti SC",Georgia,"Times New Roman",serif;
+    --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);line-height:1.8;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:50rem;margin:0 auto;padding:3.4rem 1.4rem 4rem}
+  header{text-align:center;border-bottom:1px solid var(--line);padding-bottom:2rem}
+  .imprint{font-family:var(--sans);letter-spacing:.42em;padding-left:.42em;font-size:.84rem;color:var(--accent);font-weight:700}
+  .imprint-sub{font-family:var(--sans);letter-spacing:.2em;font-size:.62rem;color:var(--ink-faint);margin-top:.5rem;text-transform:uppercase}
+  .top-rule{width:42px;height:2px;background:var(--line);margin:1.1rem auto 0}
+  h1{font-family:var(--sans);font-weight:800;font-size:2.1rem;line-height:1.25;margin:1.6rem 0 .3rem;letter-spacing:.01em}
+  h1 .en{display:block;font-size:1.25rem;color:var(--ink-soft);font-weight:700;margin-top:.35rem}
+  .rule{width:54px;height:3px;background:var(--accent2);margin:1.3rem auto}
+  .tag{color:var(--ink-soft);max-width:34rem;margin:0 auto;font-size:1.02rem}
+  .tag .small{display:block;font-size:.92rem;color:var(--ink-faint);margin-top:.3rem}
+  .cards{display:flex;gap:1.1rem;margin:2.4rem 0 1rem;flex-wrap:wrap}
+  .card{flex:1 1 16rem;background:var(--paper);border:1px solid var(--line);border-radius:16px;
+    padding:1.5rem 1.4rem;box-shadow:0 1px 0 rgba(0,0,0,.02)}
+  .card .cover{display:block;width:100%;max-width:172px;margin:.2rem auto 1.2rem;border:1px solid var(--line);border-radius:6px;box-shadow:0 6px 20px rgba(0,0,0,.08)}
+  .card h2{font-family:var(--sans);font-size:1.18rem;margin:0 0 .2rem;color:var(--accent-d);text-align:center}
+  .card .desc{font-family:var(--sans);font-size:.84rem;color:var(--ink-faint);margin-bottom:1.1rem;text-align:center}
+  .btn{display:flex;align-items:center;gap:.6rem;font-family:var(--sans);font-size:.95rem;font-weight:600;
+    text-decoration:none;padding:.7rem .95rem;border-radius:10px;margin-top:.6rem;transition:.15s}
+  .btn .ic{font-size:1.05rem}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:var(--accent-d)}
+  .btn-ghost{background:#f3f1ec;color:var(--accent-d);border:1px solid var(--line)}
+  .btn-ghost:hover{background:#eae6dc}
+  .about{font-size:1rem;color:var(--ink-soft);margin:2.2rem 0 0}
+  .about h3{font-family:var(--sans);font-size:1rem;color:var(--ink);margin:1.6rem 0 .4rem}
+  .note{font-size:.9rem;color:var(--ink-faint);background:#fbf3e8;border:1px solid #ebcfa8;border-radius:12px;padding:.9rem 1.1rem;margin-top:1.4rem}
+  footer{font-family:var(--sans);font-size:.82rem;color:var(--ink-faint);text-align:center;
+    border-top:1px solid var(--line);margin-top:2.6rem;padding-top:1.6rem;line-height:1.9}
+  footer a{color:var(--accent);text-decoration:none}
+  a{color:var(--accent)}
+  @media(max-width:560px){h1{font-size:1.7rem}.wrap{padding-top:2.4rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="imprint">通 识 读 本</div>
+    <div class="imprint-sub">Economics of Transformative AI · A General-Education Reader</div>
+    <div class="top-rule"></div>
+    <h1>AI 经济学通识课<span class="en">The Economics of Transformative AI — A Reader</span></h1>
+    <div class="rule"></div>
+    <p class="tag">看懂"变革性 AI"如何改写工作、增长、市场与社会 —— 高中生也能读懂
+      <span class="small">How transformative AI could reshape work, growth, markets &amp; society — written so a high-schooler can follow.</span>
+    </p>
+  </header>
+
+  <div class="cards">
+    <div class="card">
+      <img class="cover" src="assets/cover-zh.png" alt="中文版封面">
+      <h2>📖 中文版</h2>
+      <div class="desc">改编自 NBER 工作坊全 17 场报告</div>
+      <a class="btn btn-primary" href="AI经济学通识课.html"><span class="ic">🌐</span> 在线阅读（网页）</a>
+      <a class="btn btn-ghost" href="AI经济学通识课.pdf"><span class="ic">⬇️</span> 下载 PDF（约 121 页）</a>
+    </div>
+    <div class="card">
+      <img class="cover" src="assets/cover-en.png" alt="English edition cover">
+      <h2>📖 English</h2>
+      <div class="desc">All 17 talks, fully rewritten</div>
+      <a class="btn btn-primary" href="AI-Economics-A-Reader-EN.html"><span class="ic">🌐</span> Read online (web)</a>
+      <a class="btn btn-ghost" href="AI-Economics-A-Reader-EN.pdf"><span class="ic">⬇️</span> Download PDF (~145 pp.)</a>
+    </div>
+  </div>
+
+  <div class="about">
+    <h3>关于这本书 · About</h3>
+    2025 年 9 月，NBER 在斯坦福召集顶尖经济学家，用两天、17 场报告讨论一个问题：<em>如果 AI 强到能完成人类大部分脑力工作，经济会怎样？</em> 本书把这 17 场报告完整改写成一本通识课程，高中生也能读懂，而且<strong>一个专业术语都没删</strong>。含经济学入门小课、16 章正文、12 张配图、术语表与思考题。
+    <br><br>
+    In September 2025 the NBER gathered leading economists at Stanford for two days and 17 talks on one question: <em>if AI can do most human mental work, how does the economy change?</em> This reader rewrites all 17 talks into one beginner-friendly course — clear enough for a high-schooler, yet keeping every technical term. Includes an economics primer, 16 chapters, 12 diagrams, a glossary, and review questions.
+
+    <div class="note">
+      ⚠️ 非官方、教育用途改编，与 NBER 及演讲者无关、未获背书；改写自会议字幕，个别细节以原始论文为准。<br>
+      ⚠️ An unofficial, educational adaptation — not affiliated with or endorsed by the NBER or the speakers; rewritten from session subtitles, defer to the original papers for anything you rely on.
+    </div>
+  </div>
+
+  <footer>
+    素材来源 / Source: <a href="https://www.nber.org/conferences/economics-transformative-ai-workshop-fall-2025">NBER Economics of Transformative AI Workshop, Fall 2025</a><br>
+    制作 / Produced by Gao Fei's digital twin（高飞的电子替身）· WeChat: rohanjojo · X: <a href="https://x.com/feigaobox">@feigaobox</a><br>
+    License: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · © 2025
+  </footer>
+
+</div>
+</body>
+</html>
